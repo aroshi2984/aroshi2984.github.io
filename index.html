@@ -95,12 +95,22 @@
     </header>
 
     <div class="app-wrapper">
-      <!-- PROFILE CARD. To use your own photo: put a square image in images/
-           (e.g. images/me.jpg, ~336×336) and change src="images/profile.svg". -->
+      <!-- PROFILE CARD. Photo: images/aroshi.jpg (fallback) and the two .webp
+           sizes; replace all three to change the photo. -->
       <aside class="profile-rail">
         <div class="profile-card content-block">
           <div class="photo-frame">
-            <img src="images/profile.svg" alt="Aroshi Ali" loading="eager" width="168" height="168" />
+            <picture>
+              <source srcset="images/aroshi-168.webp 1x, images/aroshi-336.webp 2x" type="image/webp" />
+              <img
+                src="images/aroshi.jpg"
+                alt="Aroshi Ali, Lecturer, Department of CSE, BAUST Khulna"
+                loading="eager"
+                fetchpriority="high"
+                width="168"
+                height="168"
+              />
+            </picture>
           </div>
           <h1 class="profile-name" id="profile-name">Aroshi Ali</h1>
           <p id="profile-subtitle" class="title-subtitle">Lecturer, Department of CSE</p>
@@ -204,7 +214,22 @@
             <li>Agricultural &amp; Medical Imaging</li>
           </ul>
           <div class="about-actions">
-            <a id="email-link" href="mailto:aroshiali28@gmail.com" class="btn btn-primary">
+            <a
+              id="cv-download-btn"
+              href="Aroshi-Ali-CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 2v6.5a1.5 1.5 0 0 0 1.5 1.5H20v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm-.989 9.848a6.22 6.22 0 0 1-2.235 3.872c-.887.716-.076 2.121.988 1.712a6.22 6.22 0 0 1 4.471 0c1.064.41 1.875-.995.988-1.712a6.22 6.22 0 0 1-2.235-3.872c-.177-1.126-1.8-1.127-1.977 0M12 14.303l.806 1.394h-1.61zm2-12.26a2 2 0 0 1 1 .543L19.414 7a2 2 0 0 1 .543 1H14z"
+                />
+              </svg>
+              View CV
+            </a>
+            <a id="email-link" href="mailto:aroshiali28@gmail.com" class="btn btn-secondary">
               <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   fill="currentColor"

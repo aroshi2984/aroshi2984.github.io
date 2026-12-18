@@ -7,12 +7,10 @@ Live site (after enabling GitHub Pages): https://aroshi2984.github.io/
 
 ## Editing
 
-- **All content is in `index.html`.** Search for `EDIT ME`, `Your University`, `X.XX` and
-  `your.email@example.com` and replace them with your own details.
-- **Photo:** put a square photo in `images/` (e.g. `images/me.jpg`) and change
-  `src="images/profile.svg"` in `index.html`.
-- **CV button:** set `href="#"` on the *View CV* button to a link to your CV (e.g. a Google Drive share link).
-- **Social links:** update the LinkedIn, Scholar, ORCID and GitHub URLs in the profile card.
+- **All content is in `index.html`.** Copy an existing block (e.g. an `<article class="pub-card">`) to add a new entry.
+- **Photo:** replace `images/aroshi.jpg`, `images/aroshi-168.webp` and `images/aroshi-336.webp` (square images).
+- **CV:** replace `Aroshi-Ali-CV.pdf` with a new file of the same name to update the *View CV* button.
+- **Social links:** update the LinkedIn, Scholar, ResearchGate and GitHub URLs in the profile card.
 - `style.css` holds the layout and light/dark colours; `main.js` handles the theme toggle,
   mobile menu, section highlighting and back-to-top button.
 
