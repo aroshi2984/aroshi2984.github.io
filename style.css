@@ -1,0 +1,1124 @@
+/* ═══════════════════════════════════════════════════════════════════
+   FONT — Poppins, self-hosted in fonts/ (SIL Open Font License, see
+   fonts/OFL.txt). Latin + Latin Extended subsets; the browser only
+   downloads a file when the page uses characters from its range.
+   ═══════════════════════════════════════════════════════════════════ */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/poppins-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/poppins-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/poppins-500-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/poppins-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/poppins-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/poppins-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/poppins-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/poppins-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   THEME TOKENS — light in :root, dark overrides in html.dark
+   ═══════════════════════════════════════════════════════════════════ */
+:root {
+  --bg-main: #f4f6f9;
+  --text-main: #1c293b;
+  --text-muted: #46566a;
+  --brand-color: #304f82;
+  --brand-solid: #304f82;
+  --brand-solid-hover: #233d68;
+  --brand-muted: #eaf0f8;
+  --card-bg: #ffffff;
+  --card-border: #dce3eb;
+  --badge-bg: #f7f9fc;
+  --surface-solid: #ffffff; /* opaque panels (mobile menu, target card) */
+  --hover-bg: #eef2f7;
+  --border-divider: #e1e6ed;
+  --shadow:
+    0 1px 2px rgba(24, 39, 61, 0.035), 0 4px 14px rgba(24, 39, 61, 0.035);
+  --timeline-line: #c4cfdd;
+  --scrollbar: #cbd5e1;
+  --on-solid: #ffffff; /* text on brand-colored fills */
+  --nav-height: 62px;
+}
+
+html.dark {
+  --bg-main: #101721;
+  --text-main: #edf2f8;
+  --text-muted: #bdc9d8;
+  --brand-color: #b6d0f7;
+  --brand-solid: #375982;
+  --brand-solid-hover: #476d9a;
+  --brand-muted: #25364e;
+  --card-bg: #192330;
+  --card-border: #354354;
+  --badge-bg: #202c3b;
+  --surface-solid: #192330;
+  --hover-bg: rgba(255, 255, 255, 0.06);
+  --border-divider: #354354;
+  --shadow:
+    0 1px 2px rgba(0, 0, 0, 0.16), 0 4px 14px rgba(0, 0, 0, 0.12);
+  --timeline-line: #65768c;
+  --scrollbar: #65768c;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   BASE
+   ═══════════════════════════════════════════════════════════════════ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* Anchor jumps land just below the sticky navbar. */
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 14px);
+  scrollbar-gutter: stable;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+/* Poppins is a heavy font, so bold text and default headings use one step
+   lighter than the browser default (700). Components set their own. */
+strong,
+b {
+  font-weight: 600;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+}
+a {
+  color: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.corner-glow {
+  display: none;
+}
+
+/* Visually hidden; the "Skip to content" link reappears on focus. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.sr-only:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  width: auto;
+  height: auto;
+  padding: 10px 16px;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  background: var(--brand-solid);
+  color: var(--on-solid);
+  font-weight: 500;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  z-index: 100;
+}
+:focus-visible {
+  outline: 2px solid var(--brand-color);
+  outline-offset: 2px;
+}
+
+/* Quiet, opaque surfaces keep content readable in both themes. */
+.top-navbar,
+.content-block {
+  background: var(--card-bg);
+}
+.content-block {
+  border-radius: 14px;
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow);
+  padding: 32px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   TOP NAVBAR (sticky). Collapses to a hamburger dropdown ≤ 1024px.
+   ═══════════════════════════════════════════════════════════════════ */
+.top-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  border-bottom: 1px solid var(--card-border);
+  box-shadow: var(--shadow);
+}
+.nav-inner {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.nav-brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.nav-brand:hover {
+  color: var(--brand-color);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.nav-link {
+  padding: 7px 12px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+.nav-link:hover {
+  background: var(--hover-bg);
+  color: var(--brand-color);
+}
+.nav-link.active {
+  background: var(--brand-solid);
+  color: var(--on-solid);
+}
+.nav-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.nav-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+.nav-tool-btn:hover {
+  background: var(--hover-bg);
+  color: var(--brand-color);
+}
+.nav-tool-btn svg {
+  width: 20px;
+  height: 20px;
+}
+.theme-toggle-btn .icon-sun,
+html.dark .theme-toggle-btn .icon-moon {
+  display: none;
+}
+html.dark .theme-toggle-btn .icon-sun {
+  display: inline-block;
+}
+.nav-hamburger {
+  display: none;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   LAYOUT: left profile rail + main column
+   ═══════════════════════════════════════════════════════════════════ */
+.app-wrapper {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
+  gap: 24px;
+  flex-grow: 1;
+}
+aside.profile-rail {
+  width: 270px;
+  flex-shrink: 0;
+  padding: 24px 0;
+}
+/* Keep the profile card in view while scrolling on desktop. --rail-top is
+   set by main.js: just below the navbar, or negative on short windows so
+   the card first scrolls until its bottom is visible and then stays put. */
+@media (min-width: 1025px) {
+  aside.profile-rail {
+    position: sticky;
+    top: var(--rail-top, var(--nav-height));
+  }
+}
+main {
+  flex-grow: 1;
+  min-width: 0;
+  padding: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Profile card ─────────────────────────────────────────────────── */
+.profile-card {
+  padding: 24px;
+  text-align: center;
+}
+.photo-frame {
+  width: 168px;
+  height: 168px;
+  margin: 0 auto 18px;
+  border-radius: 12px;
+  padding: 4px;
+  background: #e2e8f0;
+}
+.photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.profile-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.title-subtitle {
+  font-size: 1rem;
+  color: var(--brand-color);
+  font-weight: 500;
+  margin-top: 6px;
+}
+.institution-txt {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+.profile-target {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 7px 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  background: var(--surface-solid);
+  border: 1px solid var(--border-divider);
+  border-radius: 10px;
+}
+html.dark .profile-target {
+  background: var(--badge-bg);
+}
+
+/* Social profile badges */
+.social-badges-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-divider);
+}
+.social-badge-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  background: var(--badge-bg);
+  border: 1px solid var(--card-border);
+  padding: 7px 9px;
+  border-radius: 9999px;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.social-badge-item svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.social-badge-item:hover {
+  background: var(--hover-bg);
+  color: var(--brand-color);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   SECTIONS
+   ═══════════════════════════════════════════════════════════════════ */
+.section-heading-wrap {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-divider);
+}
+.section-heading {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+
+/* ── About ────────────────────────────────────────────────────────── */
+.about-greeting {
+  font-size: clamp(1.7rem, 3.4vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+.about-greeting .greeting-name {
+  color: var(--brand-color);
+}
+.about-paragraph {
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: left;
+}
+.interests-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin: 24px 0 12px;
+}
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-divider);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--on-solid);
+  transition: background-color 0.2s;
+}
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.btn-primary {
+  background-color: var(--brand-solid);
+}
+.btn-primary:hover {
+  background-color: var(--brand-solid-hover);
+}
+.btn-secondary {
+  background-color: #334155;
+}
+.btn-secondary:hover {
+  background-color: #1e293b;
+}
+html.dark .btn-secondary {
+  background-color: #475569;
+}
+html.dark .btn-secondary:hover {
+  background-color: #334155;
+}
+
+/* ── Bulleted lists (interests, reviews, leadership, awards, contact) */
+.interests-list,
+.academic-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding-left: 4px;
+}
+/* Three research interests side by side on desktop, stacked on mobile. */
+.interests-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 20px;
+}
+@media (max-width: 760px) {
+  .interests-list {
+    grid-template-columns: 1fr;
+  }
+}
+.academic-list {
+  gap: 12px;
+}
+.interests-list li,
+.academic-list-item {
+  display: flex;
+  gap: 10px;
+}
+.interests-list li {
+  font-size: 0.92rem;
+  align-items: center;
+}
+.academic-list-item {
+  font-size: 0.95rem;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.65;
+}
+.interests-list li::before,
+.academic-list-item::before {
+  content: "•";
+  color: var(--brand-color);
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+.academic-list-item::before {
+  padding-top: 1px;
+}
+
+/* ── Timeline (Experience, Education) ─────────────────────────────── */
+.timeline-container {
+  position: relative;
+  padding-left: 28px;
+  margin-top: 16px;
+}
+.timeline-container::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background-color: var(--timeline-line);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 32px;
+}
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+/* Dot is drawn by CSS so the markup stays clean. */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -26.5px;
+  top: 6px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: var(--surface-solid);
+  border: 3px solid var(--brand-color);
+  box-sizing: border-box; /* pseudo-elements aren't matched by "*" */
+  z-index: 1;
+}
+html.dark .timeline-item::before {
+  background-color: #0b0f19;
+}
+.timeline-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.timeline-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.timeline-duration {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--brand-color);
+  background: var(--brand-muted);
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+.timeline-org {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.edu-grade {
+  font-size: 0.88rem;
+  color: var(--brand-color);
+  font-weight: 600;
+}
+.job-desc-list {
+  list-style: none;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.job-desc-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+.job-desc-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--brand-color);
+}
+
+/* ── Indexed rows (Publications, Research Projects, Thesis, Co-sup.) */
+.pub-subheading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 24px 0 14px;
+}
+.subsection-heading {
+  margin: 28px 0 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.section-heading-wrap + .pub-subheading {
+  margin-top: 0;
+}
+.pub-row-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 13px;
+  line-height: 1.45;
+}
+.pub-row-item:last-child {
+  margin-bottom: 0;
+}
+.pub-row-idx {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 36px;
+  padding-top: 2px;
+  flex-shrink: 0;
+  font-weight: 500;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.pub-idx-num {
+  font-size: 0.85rem;
+}
+.pub-row-content {
+  flex-grow: 1;
+  min-width: 0;
+}
+.pub-title {
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 3px;
+}
+.pub-title a,
+.simple-entry-title a {
+  color: var(--brand-color);
+  text-decoration: underline;
+  text-decoration-color: var(--timeline-line);
+  text-underline-offset: 3px;
+}
+.pub-title a:hover,
+.pub-title a:focus,
+.simple-entry-title a:hover {
+  color: var(--brand-color);
+  text-decoration-color: currentColor;
+}
+.pub-authors {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.pub-authors .me {
+  color: var(--brand-color);
+  font-weight: 500;
+}
+.pub-venue {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.pub-meta-badge {
+  font-size: 0.75rem;
+  background: var(--brand-muted);
+  color: var(--brand-color);
+  padding: 1px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* Publications: numbered list (1. 2. 3.) — bold quoted title, authors with
+   the owner highlighted + "First author" badge, then "Venue, Year". */
+.pub-list {
+  padding-left: 1.6em;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+.pub-list .pub-item {
+  margin-bottom: 15px;
+  padding-left: 4px;
+}
+.pub-list .pub-item:last-child {
+  margin-bottom: 0;
+}
+.pub-list .pub-item::marker {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+/* Title on the left, year pinned to the right edge (like a CV). */
+.pub-list .pub-head {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 2px;
+}
+.pub-list .pub-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+.pub-list .pub-year {
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+/* Authors (and project/thesis details) sit quietly under the title:
+   smaller and in the muted grey, so the title stays the focus. */
+.pub-list .pub-authors,
+.pub-list .pub-venue {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-top: 1px;
+  margin-bottom: 1px;
+}
+.pub-list .pub-meta-badge,
+.pub-cards .pub-meta-badge {
+  margin-left: 6px;
+  padding: 2px 8px;
+  font-weight: 600;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* Publications: numbered titles, authors, and year / venue pills. */
+.pub-cards {
+  color: var(--text-main);
+  line-height: 1.55;
+  counter-reset: pub; /* numbering restarts in each list (1., 2., …) */
+}
+/* Numbered list: the number sits in its own left column, the pills, title
+   and authors stack in the right column. */
+.pub-card {
+  counter-increment: pub;
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  margin-bottom: 20px;
+}
+.pub-card::before {
+  content: counter(pub) ".";
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.pub-card > * {
+  grid-column: 2;
+}
+.pub-card:last-child {
+  margin-bottom: 0;
+}
+.pub-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+.pub-pill {
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.5;
+  padding: 1px 9px;
+  border-radius: 9999px;
+  background: var(--badge-bg);
+  border: 1px solid var(--border-divider);
+  color: var(--text-muted);
+}
+/* Venue pill: a bit bolder and darker than the year pill. */
+.pub-pill:not(.pub-pill-year) {
+  font-weight: 600;
+  color: var(--text-main);
+}
+.pub-pill-year {
+  background: var(--brand-muted);
+  border-color: var(--brand-muted);
+  color: var(--brand-color);
+}
+.pub-cards .pub-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+.pub-cards .pub-authors {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+/* Status sub-titles (Conferences / Journals, Ongoing / Completed). */
+.cosup-status-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--brand-color);
+  margin: 4px 0 14px;
+  letter-spacing: 0.02em;
+}
+
+/* ── Projects (software / web) ────────────────────────────────────── */
+#dev-projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.simple-entry-title {
+  font-size: 0.98rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.simple-entry-desc {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  text-align: left;
+}
+.simple-entry-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.simple-entry-meta .meta-label {
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+/* ── Teaching table ───────────────────────────────────────────────── */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-divider);
+  border-radius: 12px;
+  background: var(--badge-bg);
+}
+.teaching-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+.teaching-table th {
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--border-divider);
+}
+.teaching-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-divider);
+}
+.teaching-table tr:last-child td {
+  border-bottom: none;
+}
+.course-code {
+  font-family: inherit; /* same font as the rest of the table */
+  font-weight: 500;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+/* ── Contact + footer ─────────────────────────────────────────────── */
+.contact-list-link {
+  color: var(--brand-color);
+  text-decoration: underline;
+  text-decoration-color: var(--timeline-line);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+.contact-list-link:hover {
+  color: var(--brand-color);
+  text-decoration-color: currentColor;
+}
+.contact-label {
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+.site-footer {
+  text-align: center;
+  padding: 24px 32px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* ── Back-to-top button (appears after 400px of scroll) ───────────── */
+.back-to-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 60;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--brand-solid);
+  color: var(--on-solid);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s,
+    background-color 0.2s;
+}
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-to-top:hover {
+  background-color: var(--brand-solid-hover);
+}
+.back-to-top svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   ≤ 1024px: hamburger menu, profile card stacks above content
+   ═══════════════════════════════════════════════════════════════════ */
+/* Mid-size desktops: tighten the nav links so they never crowd the
+   brand or wrap onto a second line. */
+@media (min-width: 1025px) and (max-width: 1199px) {
+  .nav-inner {
+    gap: 10px;
+  }
+  .nav-links {
+    gap: 0;
+  }
+  .nav-link {
+    padding: 6px 8px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --nav-height: 58px;
+  }
+  .nav-inner {
+    gap: 10px;
+  }
+  .nav-brand {
+    margin-right: auto;
+  }
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 49;
+    margin-left: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 10px 16px 14px;
+    background: var(--surface-solid);
+    border-bottom: 1px solid var(--border-divider);
+    box-shadow: var(--shadow);
+    display: none;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-link {
+    padding: 10px 14px;
+  }
+  .nav-hamburger {
+    display: inline-flex;
+  }
+  .app-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 16px;
+    gap: 0;
+  }
+  aside.profile-rail {
+    width: 100%;
+    padding: 24px 0 0;
+  }
+  .back-to-top {
+    bottom: 18px;
+    right: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .content-block {
+    padding: 24px 20px;
+  }
+  .profile-card {
+    padding: 24px;
+  }
+  .pub-list .pub-head {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
