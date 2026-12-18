@@ -3,7 +3,7 @@
 A static, single-page portfolio (HTML + CSS + a little JavaScript, no build step).
 Layout adapted from [saadbaust.github.io](https://github.com/saadbaust/saadbaust.github.io).
 
-Live site (after enabling GitHub Pages): https://aroshi2984.github.io/aroshiali/
+Live site (after enabling GitHub Pages): https://aroshi2984.github.io/
 
 ## Editing
 
